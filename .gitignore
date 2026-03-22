@@ -1,0 +1,8 @@
+# Playwright Test Reports
+
+This folder contains HTML test reports generated after running tests.
+
+To view a report, run:
+```bash
+npx playwright show-report
+```
